@@ -1,0 +1,94 @@
+[
+  {
+    "rnn_type": "rnn",
+    "hidden_dim": 256,
+    "num_layers": 2,
+    "embed_dim": 64,
+    "epochs": 15,
+    "losses": [
+      3.106890113021936,
+      2.3876421884029706,
+      2.19398512412946,
+      2.077597830995102,
+      1.9956003185594353,
+      1.9352228887530043,
+      1.8798563331429787,
+      1.8371785733269392,
+      1.799058950240116,
+      1.7663950309420597,
+      1.7364893975005176,
+      1.711593147497247,
+      1.6862923404565406,
+      1.6638098498039953,
+      1.6410468120299655
+    ],
+    "samples": {
+      "temp_0.5": "Why did the said to the barter to get to the firate in the barber to get to the compery to the man the better to the because the fish a mind can mone of the barbied in the commiters way to the stare it was a pater? A really one when he was of shareled should who do you call a cow much the selt from and said bucken out the chicken call a play... ...and the man with the parter the the carse a cot tame to the mest recorted to be the say to the too a say to the other do you call a cow walks into a bar... When ",
+      "temp_0.8": "Why did the timmed to the other say to the ear head in light in Backing back for a wornd with thing his terrape pausing.\n<end>\nI wenten a bound the \" a backet.\n<end>\nWhat do you call a cause out the from the entsiep? \"Ne gost today fAb-Neghinus/amp... ...all a pis tide to plays? A parino cat a soday, hear to miter and a bulding a digratule tooth a dog in the lather but strephanes his by getting it. The ludny was a bats and to chocol a bar says a seit to the fup to the can does an Why it gotting like the in",
+      "temp_1.0": "Why did the will it worldes Possing creokve fleeld and sow shiar and say? When you wantrpon artion some cilled.\n<end>\nWhy cardy the bus save soiders doel a came with forsibationDre.\n<end>\nI was rugct is a mas joke. W] Nicle dogsing? Because the cheirs steroand asks of offerant back\n<end>\nI fiel A shice for the coth and out a Patckring? The rustarby? Buccuterny... ...a laumprowolddicken to put lethers? You says bee.\n<end>\nWhat do you caln a bad? Dootous went? Nug mach... asd \"Cor!\n<end>\nKnock. ent go to bra"
+    },
+    "seed_text": "Why did the",
+    "trigram_overlap_with_corpus": 0.07547169811320754,
+    "final_loss": 1.6410468120299655,
+    "elapsed_seconds": 90.89013504981995,
+    "vocab_size": 90
+  },
+  {
+    "rnn_type": "lstm",
+    "hidden_dim": 192,
+    "num_layers": 2,
+    "embed_dim": 64,
+    "epochs": 10,
+    "losses": [
+      3.603781939374635,
+      3.206946270058043,
+      2.8807907844093124,
+      2.569467477169801,
+      2.393457473325914,
+      2.2854931901005617,
+      2.2065516815571784,
+      2.1408664391298635,
+      2.085792511919869,
+      2.037787129682798
+    ],
+    "samples": {
+      "temp_0.5": "Why did the too back the the to the was the minto pellist picke.\n<end>\nWhat do you watt of to the parter a colles hat the boat do you was gust what in a ears a chours a to coop in the wat the call fous a to the mater there on a corded of in the wan a gith of mast an a lilled a chere the fing the say a call a fall the a to wat the gouse the bean a facch and a lamaur a the ore one man the mas a was the one hand a bear sick on the hear to call a cause the can a call the paed so fack a to pone to weat in me to",
+      "temp_0.8": "Why did the ingram a can go cauninstave to tare aluate!\n<end>\nWhat do the farow and roochen Id onlit bice and ala pury sind oot boigh. Buse wors poutle the mower hevro atdeling. to mo fellode wighs? What do a creictade he misten the pance tere sant, Glerit Cekees in ot call to Lpur.\n<end>\nWhy do you mut a tin? Den's fere sher in \"LSLean ole a urtise becter. Treerd sath the pramtuse whas the wince.\n<end>\nWhat \"ous a Tland an ilmath ous.\n<end>\nHow do dety whot dian in saepterning an ow when fut was fan of be",
+      "temp_1.0": "Why did the rakandir yever. Necalanfoet?.\n<end>\nDow atelg the ren.... *to call you slisieg did the lony cowes redoliag het?'ch he carminy regateer dod a lays sal min't boj lvut nemlass ic sheu a bitave are giss stow tho but am(uvook Sock!\n<end>\nWhit do tound whletto a that the sery the ramrorse pardy.. TPut sisan, fao sie read? Nox\n<end>\nWhat do coad cou banle sturangedtemes mite Vapa troily hins becaly to gamy\n<end>\nHow do berward grey? I wite the pulathen aunfe sheman Gomer\n<end>\nWost shollatens it Gas h"
+    },
+    "seed_text": "Why did the",
+    "trigram_overlap_with_corpus": 0.05,
+    "final_loss": 2.037787129682798,
+    "elapsed_seconds": 119.18879389762878,
+    "vocab_size": 90
+  },
+  {
+    "rnn_type": "gru",
+    "hidden_dim": 192,
+    "num_layers": 2,
+    "embed_dim": 64,
+    "epochs": 10,
+    "losses": [
+      3.5172298578084003,
+      2.767044384178546,
+      2.4037171223717277,
+      2.231575078154781,
+      2.105616536904696,
+      2.0093328661057828,
+      1.930852679536549,
+      1.8641723358441098,
+      1.8073173511238871,
+      1.7578294406621326
+    ],
+    "samples": {
+      "temp_0.5": "Why did the really who langer have was a say for the stares the was meat when hear walk and a tord thelu have the really in parster beet and what showed of a for a back? A says the favored a bar.\n<end>\nI get when he was to the got that but his bears and say to the road and sear and a plated to the nectes and soup the are fiver his fich for a conthing work when the rold side and a does so med on when he around is for the a back at the man to be starl? Because resh say with a cow were the roing and the diffe",
+      "temp_0.8": "Why did the ingessed. \"I the love won liokecuse. What do you call a read askite the drives to firll? Corse tock?t~D/2//what seed and mod and Slabbing a plawy and aurity at him hear abarted of hose frineds to nake it own of vething done? Bedated\n<end>\nI was I was over call an is hold it when a but and and a bar is fallicalen, into a play with the omtorturess they but your the exell ofn say'le jofwate? He was this seiginal of quotens make got who and but's mething Farted lady his acon does rogttell? He walke",
+      "temp_1.0": "Why did the said it was a woot kish who BaDu: proun\" is pirys ive applayed with, woron fhroud shorser,* I gitners teperter? Jetwedn\n<end>\nWhat did the oke the laze, Roone.\n<end>\nWhy did xallly does goif a laug)? There Dike batb, and to lave walk? I blcakes bug 1!-.: X.\n<end>\n\nlear S get mise elaays mame azopiut.\n<end>\nA but Sawea mo lig this Rompiathing What did the drminksthison\" Frange dife?. It and on tell if Denter... hat ale drink broke you. Casson I womL, I who's Delling out.\n<ed>\nI fant go dun stord"
+    },
+    "seed_text": "Why did the",
+    "trigram_overlap_with_corpus": 0.061224489795918366,
+    "final_loss": 1.7578294406621326,
+    "elapsed_seconds": 105.8032910823822,
+    "vocab_size": 90
+  }
+]

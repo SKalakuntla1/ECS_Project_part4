@@ -1,0 +1,14 @@
+Device: cpu
+
+=== Classifier [RNN] (hidden=128, layers=1, dropout=0.3) ===
+loading IMDB (2500/class train, 1000/class test)…
+  train=5000  test=2000  vocab=12657
+epoch  1: train_loss=0.7040  test_loss=0.6976  test_acc=0.5095
+epoch  2: train_loss=0.6804  test_loss=0.7064  test_acc=0.5040
+epoch  3: train_loss=0.6599  test_loss=0.7264  test_acc=0.4925
+epoch  4: train_loss=0.6317  test_loss=0.7526  test_acc=0.5040
+epoch  5: train_loss=0.6126  test_loss=0.7818  test_acc=0.4955
+final: acc=0.4955  prec=0.4897  rec=0.2130  f1=0.2969  (79.0s)
+
+=== Classifier [LSTM] (hidden=128, layers=1, dropout=0.3) ===
+epoch  1: train_loss=0.6950  test_loss=0.6929  test_acc=0.5150

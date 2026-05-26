@@ -1,0 +1,41 @@
+Device: cpu
+
+=== Classifier [RNN] (hidden=128, layers=1, dropout=0.5) ===
+loading IMDB (1500/class train, 500/class test)…
+  train=3000  test=1000  vocab=9285
+epoch  1: train_loss=0.7120  test_loss=0.6971  test_acc=0.5260
+epoch  2: train_loss=0.6796  test_loss=0.7020  test_acc=0.5130
+epoch  3: train_loss=0.6648  test_loss=0.7206  test_acc=0.5050
+epoch  4: train_loss=0.6306  test_loss=0.7598  test_acc=0.5070
+epoch  5: train_loss=0.6433  test_loss=0.7168  test_acc=0.5180
+epoch  6: train_loss=0.6611  test_loss=0.7075  test_acc=0.5000
+epoch  7: train_loss=0.6673  test_loss=0.7092  test_acc=0.5090
+epoch  8: train_loss=0.6667  test_loss=0.7063  test_acc=0.5220
+final: acc=0.5220  prec=0.5192  rec=0.5960  f1=0.5549  (50.7s)
+
+=== Classifier [LSTM] (hidden=128, layers=1, dropout=0.5) ===
+epoch  1: train_loss=0.6961  test_loss=0.6941  test_acc=0.5160
+epoch  2: train_loss=0.6802  test_loss=0.6977  test_acc=0.5160
+epoch  3: train_loss=0.6599  test_loss=0.7032  test_acc=0.5270
+epoch  4: train_loss=0.6240  test_loss=0.7184  test_acc=0.5290
+epoch  5: train_loss=0.5563  test_loss=0.7211  test_acc=0.5880
+epoch  6: train_loss=0.5111  test_loss=0.7718  test_acc=0.5690
+epoch  7: train_loss=0.4177  test_loss=0.7763  test_acc=0.6080
+epoch  8: train_loss=0.3699  test_loss=0.8332  test_acc=0.5730
+final: acc=0.5730  prec=0.6103  rec=0.4040  f1=0.4862  (39.3s)
+
+=== Classifier [GRU] (hidden=128, layers=1, dropout=0.5) ===
+epoch  1: train_loss=0.6979  test_loss=0.6973  test_acc=0.5060
+epoch  2: train_loss=0.6784  test_loss=0.7017  test_acc=0.5070
+epoch  3: train_loss=0.6588  test_loss=0.7073  test_acc=0.5220
+epoch  4: train_loss=0.6196  test_loss=0.7046  test_acc=0.5440
+epoch  5: train_loss=0.5753  test_loss=0.7341  test_acc=0.5560
+epoch  6: train_loss=0.4995  test_loss=0.7389  test_acc=0.6130
+epoch  7: train_loss=0.4094  test_loss=0.8289  test_acc=0.5950
+epoch  8: train_loss=0.3472  test_loss=0.8530  test_acc=0.6360
+final: acc=0.6360  prec=0.6308  rec=0.6560  f1=0.6431  (39.9s)
+
+=== classification done ===
+  RNN: acc=0.5220 f1=0.5549 time=50.7s
+  LSTM: acc=0.5730 f1=0.4862 time=39.3s
+  GRU: acc=0.6360 f1=0.6431 time=39.9s

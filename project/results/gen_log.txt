@@ -1,0 +1,145 @@
+Device: cpu
+
+=== Generator [RNN] (hidden=256, layers=2) ===
+  corpus chars=139330  unique=90
+epoch  1: loss=3.1069
+epoch  2: loss=2.3876
+epoch  3: loss=2.1940
+epoch  4: loss=2.0776
+epoch  5: loss=1.9956
+epoch  6: loss=1.9352
+epoch  7: loss=1.8799
+epoch  8: loss=1.8372
+epoch  9: loss=1.7991
+epoch 10: loss=1.7664
+epoch 11: loss=1.7365
+epoch 12: loss=1.7116
+epoch 13: loss=1.6863
+epoch 14: loss=1.6638
+epoch 15: loss=1.6410
+
+--- sample (temperature=0.5) ---
+Why did the said to the barter to get to the firate in the barber to get to the compery to the man the better to the because the fish a mind can mone of the barbied in the commiters way to the stare it was a pater? A really one when he was of shareled should who do you call a cow much the selt from and said bucken out the chicken call a play... ...and the man with the parter the the carse a cot tame to the mest recorted to be the say to the too a say to the other do you call a cow walks into a bar... When 
+
+--- sample (temperature=0.8) ---
+Why did the timmed to the other say to the ear head in light in Backing back for a wornd with thing his terrape pausing.
+<end>
+I wenten a bound the " a backet.
+<end>
+What do you call a cause out the from the entsiep? "Ne gost today fAb-Neghinus/amp... ...all a pis tide to plays? A parino cat a soday, hear to miter and a bulding a digratule tooth a dog in the lather but strephanes his by getting it. The ludny was a bats and to chocol a bar says a seit to the fup to the can does an Why it gotting like the in
+
+--- sample (temperature=1.0) ---
+Why did the will it worldes Possing creokve fleeld and sow shiar and say? When you wantrpon artion some cilled.
+<end>
+Why cardy the bus save soiders doel a came with forsibationDre.
+<end>
+I was rugct is a mas joke. W] Nicle dogsing? Because the cheirs steroand asks of offerant back
+<end>
+I fiel A shice for the coth and out a Patckring? The rustarby? Buccuterny... ...a laumprowolddicken to put lethers? You says bee.
+<end>
+What do you caln a bad? Dootous went? Nug mach... asd "Cor!
+<end>
+Knock. ent go to bra
+final loss=1.6410  trigram_overlap=0.075  (90.9s)
+
+=== Generator [LSTM] (hidden=256, layers=2) ===
+  corpus chars=139330  unique=90
+epoch  1: loss=3.5663
+epoch  2: loss=3.1213
+epoch  3: loss=2.7145
+epoch  4: loss=2.4260
+epoch  5: loss=2.2729
+epoch  6: loss=2.1756
+epoch  7: loss=2.0990
+epoch  8: loss=2.0385
+epoch  9: loss=1.9878
+epoch 10: loss=1.9448
+epoch 11: loss=1.9030
+Device: cpu
+already have: {'rnn'}
+
+=== Generator [LSTM] (hidden=192, layers=2) ===
+  corpus chars=139330  unique=90
+epoch  1: loss=3.6038
+epoch  2: loss=3.2069
+epoch  3: loss=2.8808
+epoch  4: loss=2.5695
+epoch  5: loss=2.3935
+epoch  6: loss=2.2855
+epoch  7: loss=2.2066
+epoch  8: loss=2.1409
+epoch  9: loss=2.0858
+epoch 10: loss=2.0378
+
+--- sample (temperature=0.5) ---
+Why did the too back the the to the was the minto pellist picke.
+<end>
+What do you watt of to the parter a colles hat the boat do you was gust what in a ears a chours a to coop in the wat the call fous a to the mater there on a corded of in the wan a gith of mast an a lilled a chere the fing the say a call a fall the a to wat the gouse the bean a facch and a lamaur a the ore one man the mas a was the one hand a bear sick on the hear to call a cause the can a call the paed so fack a to pone to weat in me to
+
+--- sample (temperature=0.8) ---
+Why did the ingram a can go cauninstave to tare aluate!
+<end>
+What do the farow and roochen Id onlit bice and ala pury sind oot boigh. Buse wors poutle the mower hevro atdeling. to mo fellode wighs? What do a creictade he misten the pance tere sant, Glerit Cekees in ot call to Lpur.
+<end>
+Why do you mut a tin? Den's fere sher in "LSLean ole a urtise becter. Treerd sath the pramtuse whas the wince.
+<end>
+What "ous a Tland an ilmath ous.
+<end>
+How do dety whot dian in saepterning an ow when fut was fan of be
+
+--- sample (temperature=1.0) ---
+Why did the rakandir yever. Necalanfoet?.
+<end>
+Dow atelg the ren.... *to call you slisieg did the lony cowes redoliag het?'ch he carminy regateer dod a lays sal min't boj lvut nemlass ic sheu a bitave are giss stow tho but am(uvook Sock!
+<end>
+Whit do tound whletto a that the sery the ramrorse pardy.. TPut sisan, fao sie read? Nox
+<end>
+What do coad cou banle sturangedtemes mite Vapa troily hins becaly to gamy
+<end>
+How do berward grey? I wite the pulathen aunfe sheman Gomer
+<end>
+Wost shollatens it Gas h
+final loss=2.0378  trigram_overlap=0.050  (119.2s)
+
+=== Generator [GRU] (hidden=192, layers=2) ===
+  corpus chars=139330  unique=90
+epoch  1: loss=3.5172
+epoch  2: loss=2.7670
+epoch  3: loss=2.4037
+epoch  4: loss=2.2316
+epoch  5: loss=2.1056
+epoch  6: loss=2.0093
+epoch  7: loss=1.9309
+epoch  8: loss=1.8642
+epoch  9: loss=1.8073
+epoch 10: loss=1.7578
+
+--- sample (temperature=0.5) ---
+Why did the really who langer have was a say for the stares the was meat when hear walk and a tord thelu have the really in parster beet and what showed of a for a back? A says the favored a bar.
+<end>
+I get when he was to the got that but his bears and say to the road and sear and a plated to the nectes and soup the are fiver his fich for a conthing work when the rold side and a does so med on when he around is for the a back at the man to be starl? Because resh say with a cow were the roing and the diffe
+
+--- sample (temperature=0.8) ---
+Why did the ingessed. "I the love won liokecuse. What do you call a read askite the drives to firll? Corse tock?t~D/2//what seed and mod and Slabbing a plawy and aurity at him hear abarted of hose frineds to nake it own of vething done? Bedated
+<end>
+I was I was over call an is hold it when a but and and a bar is fallicalen, into a play with the omtorturess they but your the exell ofn say'le jofwate? He was this seiginal of quotens make got who and but's mething Farted lady his acon does rogttell? He walke
+
+--- sample (temperature=1.0) ---
+Why did the said it was a woot kish who BaDu: proun" is pirys ive applayed with, woron fhroud shorser,* I gitners teperter? Jetwedn
+<end>
+What did the oke the laze, Roone.
+<end>
+Why did xallly does goif a laug)? There Dike batb, and to lave walk? I blcakes bug 1!-.: X.
+<end>
+
+lear S get mise elaays mame azopiut.
+<end>
+A but Sawea mo lig this Rompiathing What did the drminksthison" Frange dife?. It and on tell if Denter... hat ale drink broke you. Casson I womL, I who's Delling out.
+<ed>
+I fant go dun stord
+final loss=1.7578  trigram_overlap=0.061  (105.8s)
+
+=== generation done ===
+  RNN: loss=1.6410 overlap=0.075 time=90.9s
+  LSTM: loss=2.0378 overlap=0.050 time=119.2s
+  GRU: loss=1.7578 overlap=0.061 time=105.8s

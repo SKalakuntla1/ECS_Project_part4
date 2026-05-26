@@ -1,0 +1,42 @@
+[
+  {
+    "label": "LSTM h=64",
+    "rnn_type": "lstm",
+    "hidden_dim": 64,
+    "num_layers": 1,
+    "accuracy": 0.55,
+    "f1": 0.5974955277280859,
+    "precision": 0.540453074433657,
+    "recall": 0.668
+  },
+  {
+    "label": "LSTM h=128",
+    "rnn_type": "lstm",
+    "hidden_dim": 128,
+    "num_layers": 1,
+    "accuracy": 0.555,
+    "f1": 0.4137022397891963,
+    "precision": 0.6061776061776062,
+    "recall": 0.314
+  },
+  {
+    "label": "LSTM h=192",
+    "rnn_type": "lstm",
+    "hidden_dim": 192,
+    "num_layers": 1,
+    "accuracy": 0.528,
+    "f1": 0.44075829383886256,
+    "precision": 0.5406976744186046,
+    "recall": 0.372
+  },
+  {
+    "label": "LSTM h=128, L=2",
+    "rnn_type": "lstm",
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "accuracy": 0.553,
+    "f1": 0.6221470836855453,
+    "precision": 0.5387994143484627,
+    "recall": 0.736
+  }
+]
